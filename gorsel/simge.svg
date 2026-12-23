@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Ana ekran simgesi: gece zemininde konuşma balonu, içinde yeşil andon lambası. Kenara kadar dolu zemin ve ortadaki
+       %60'lık alanda çizim: Android yuvarlak ya da damla maskesiyle kırpsa da balon kesilmez. -->
+  <defs>
+    <linearGradient id="zemin" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#14305a"/>
+      <stop offset="0.6" stop-color="#0a1424"/>
+    </linearGradient>
+    <radialGradient id="lamba" cx="0.38" cy="0.32" r="0.7">
+      <stop offset="0" stop-color="#e9fff4"/>
+      <stop offset="0.35" stop-color="#5df0ad"/>
+      <stop offset="1" stop-color="#1fd286"/>
+    </radialGradient>
+    <radialGradient id="isik" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1fd286" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1fd286" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#zemin)"/>
+  <path d="M256 126c-82 0-148 54-148 121 0 37 20 70 52 92l-12 50 56-28c16 5 34 8 52 8 82 0 148-55 148-122S338 126 256 126z"
+        fill="#eaf0f6" fill-opacity="0.08" stroke="#eaf0f6" stroke-width="18" stroke-linejoin="round"/>
+  <circle cx="256" cy="247" r="78" fill="url(#isik)"/>
+  <circle cx="256" cy="247" r="40" fill="url(#lamba)"/>
+</svg>
