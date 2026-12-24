@@ -69,11 +69,10 @@ h1 span{position:absolute;top:-.56em;white-space:nowrap}
 .alt p{font-size:clamp(1.15rem,1.75vw,1.65rem);font-weight:600;line-height:1.35;max-width:25em;letter-spacing:-.012em;text-wrap:balance}
 .dugme{display:inline-block;flex:none;background:var(--lamba);color:#06221a;font-weight:800;font-size:1.08rem;letter-spacing:-.01em;text-decoration:none;padding:17px 28px;border-radius:999px;transition:background .15s,transform .15s}
 .dugme:hover{background:#5df0ad}.dugme:active{transform:scale(.98)}
-.js .soz,.js .not,.js .alt>*{opacity:0}
+.js .soz,.js .not{opacity:0}
 .soz-geldi .soz{animation:savrul 1s cubic-bezier(.2,.8,.2,1) both}
 .not-geldi .not{animation:otur .7s cubic-bezier(.2,.9,.25,1) both}
-.not-geldi .alt>*{animation:belir .8s .35s both}
-.duragan .soz,.duragan .not,.duragan .alt>*{opacity:1!important;animation:none!important}
+.duragan .soz,.duragan .not{opacity:1!important;animation:none!important}
 @keyframes savrul{0%{opacity:0;transform:translate(14%,60%) rotate(5deg);filter:blur(10px)}100%{opacity:1;transform:none;filter:none}}
 @keyframes otur{0%{opacity:0;transform:translateY(-46%)}100%{opacity:1;transform:none}}
 @keyframes belir{0%{opacity:0}100%{opacity:1}}
